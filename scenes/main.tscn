@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://brpqy8w0eoe7l"]
 
 [ext_resource type="PackedScene" uid="uid://dy3ivcmfqbjjx" path="res://scenes/player.tscn" id="1_o5qli"]
+[ext_resource type="PackedScene" uid="uid://d3rlys1p2g7oi" path="res://scenes/enemi.tscn" id="2_enemi"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0wfyh"]
 size = Vector2(639, 20)
@@ -23,3 +24,6 @@ color = Color(1, 0.47429025, 0.4444329, 1)
 
 [node name="Player" parent="." unique_id=148183626 instance=ExtResource("1_o5qli")]
 position = Vector2(100, 300)
+
+[node name="Enemi" parent="." unique_id=1018845341 instance=ExtResource("2_enemi")]
+position = Vector2(420, 324)

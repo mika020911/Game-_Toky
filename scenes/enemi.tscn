@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://d3rlys1p2g7oi"]
+
+[ext_resource type="Script" uid="uid://cnsv60f0g52n7" path="res://scripts/enemi.gd" id="1_enemi"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yulsu"]
+size = Vector2(15, 31)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2tsnu"]
+size = Vector2(16, 32)
+
+[node name="Enemi" type="CharacterBody2D" unique_id=1018845341]
+script = ExtResource("1_enemi")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=3755085]
+position = Vector2(-0.5, 0.5)
+shape = SubResource("RectangleShape2D_yulsu")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=621545271]
+offset_left = -8.0
+offset_top = -16.0
+offset_right = 8.0
+offset_bottom = 16.0
+color = Color(0.5247842, 1, 0.6541395, 1)
+
+[node name="AttackHitbox" type="Area2D" parent="." unique_id=581146985]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AttackHitbox" unique_id=1960487652]
+shape = SubResource("RectangleShape2D_2tsnu")
